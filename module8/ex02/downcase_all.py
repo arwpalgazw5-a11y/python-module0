@@ -7,4 +7,4 @@ if len(sys.argv) == 1:
     print("none")
 else:
     for t in sys.argv[1:]:
-        print(idowncase_it)t))
+        print(downcase_it(t))
