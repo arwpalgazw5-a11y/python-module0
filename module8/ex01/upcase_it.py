@@ -1,4 +1,4 @@
 #!/usr/bin/env python3
 def upcase_it(e):
     return e.upper()
-print(i("hello"))
+print(upcase_it("hello"))
