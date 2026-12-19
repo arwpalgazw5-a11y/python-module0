@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 
-def i(name="noble stranger"):
+def greetings(name="noble stranger"):
     if not isinstance(name, str):
         print("Error! It was not a name.")
     else:
         print(f"Hello, {name}.")
 
-i("Alexandra")
-i("Wil")
-i()
-i(42)
+greetings("Alexandra")
+greetings("Wil")
+greetings()
+greetings(42)
